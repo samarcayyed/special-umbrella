@@ -1,0 +1,29 @@
+# React
+node_modules/
+build/
+public/intel-website-react/node_modules/
+public/intel-website-react/build/
+public/intel-website-react/src.backup/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.back
+*.old
