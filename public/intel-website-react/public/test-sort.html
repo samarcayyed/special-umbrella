@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Sort Utilities - Intel Partners</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        h1 { color: #2c3e50; }
+        pre { background: #f8f9fa; padding: 15px; border-radius: 5px; border-left: 4px solid #3498db; }
+        .success { color: #27ae60; font-weight: bold; }
+        .location { margin-top: 20px; padding-top: 20px; border-top: 1px solid #e9ecef; color: #7f8c8d; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Intel Partner Sort Utilities Test</h1>
+        <p>Testing modern <code>toSorted()</code> immutable stable sort</p>
+        
+        <div id="output">
+            <pre>Loading test results...</pre>
+        </div>
+        
+        <div class="location">
+            📍 L-369 G.T Road, Baghbanpura, Lahore, Pakistan<br>
+            © 2026 Samar Hussain Syed | AdSense: ca-pub-3069979983539131
+        </div>
+    </div>
+
+    <script type="module">
+        import { testSortUtilities } from './src/utils/sortUtils.js';
+        
+        const output = document.getElementById('output');
+        
+        try {
+            const result = testSortUtilities();
+            output.innerHTML = `<pre style="border-left-color: #27ae60;">✅ ${result}</pre>`;
+        } catch (error) {
+            output.innerHTML = `<pre style="border-left-color: #e74c3c;">❌ Error: ${error.message}</pre>`;
+        }
+    </script>
+</body>
+</html>

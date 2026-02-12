@@ -1,7 +1,8 @@
-import React from "react";
+﻿import React from "react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import CaseStudies from '../components/CaseStudies';
 import AdSenseAd from "../components/AdSenseAd";
 
 const HomePage = () => {
@@ -291,3 +292,4 @@ Object.assign(styles.contactButton, {
 });
 
 export default HomePage;
+

@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 import ContactPage from "./pages/ContactPage";
@@ -12,6 +12,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/home" element={<HomePage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/case-studies" element={<CaseStudies />} />
           <Route path="/projects" element={
             <div style={{ padding: "3rem", textAlign: "center" }}>
               <h1>My Projects</h1>
@@ -60,3 +61,4 @@ function App() {
 }
 
 export default App;
+
