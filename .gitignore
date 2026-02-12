@@ -27,3 +27,8 @@ Thumbs.db
 *.backup
 *.back
 *.old
+
+# Submodules
+arm-trusted-firmware/
+astc-encoder/
+proof-html/
